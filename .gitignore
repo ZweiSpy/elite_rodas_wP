@@ -1,2 +1,12 @@
 Backup_index1.html
 eliterodas-wbpg.html
+node_modules/
+.vercel/
+.cursor/
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
+.DS_Store
+assets/WhatsApp Image*

@@ -1,5 +1,8 @@
 # PLAN.md — Elite Rodas WebSimples (SSD)
 
+> **Repositório Oficial:** `https://github.com/ZweiSpy/elite_rodas_wP` | **Produção:** `https://www.eliterodas.com.br`  
+> **Papel de Ecossistema:** Vitrine Comercial + Servidor Satélite OAuth2 Opção B (Upstash Redis `GETDEL` one-shot) para `ZweiSpy/Projeto_Visao_Chassi_OLIST`.
+
 ## Papéis de execução
 
 | Papel | Responsável | Escopo |
